@@ -1,1 +1,0 @@
-This is my data pipeline project for market data.
